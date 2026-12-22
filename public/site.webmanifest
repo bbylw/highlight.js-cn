@@ -1,0 +1,13 @@
+{
+  "name": "Highlight.js",
+  "short_name": "Highlight.js",
+  "description": "零依赖的 JavaScript 语法高亮库，支持 194 种语言与 266 套主题。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080a0f",
+  "theme_color": "#080a0f",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

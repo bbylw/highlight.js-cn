@@ -1,0 +1,1166 @@
+[
+  {
+    "id": "properties",
+    "name": ".properties",
+    "aliases": ["properties"],
+    "common": false
+  },
+  {
+    "id": "1c",
+    "name": "1C:Enterprise",
+    "aliases": ["1c"],
+    "common": false
+  },
+  {
+    "id": "actionscript",
+    "name": "ActionScript",
+    "aliases": ["actionscript", "as"],
+    "common": false
+  },
+  {
+    "id": "ada",
+    "name": "Ada",
+    "aliases": ["ada"],
+    "common": false
+  },
+  {
+    "id": "angelscript",
+    "name": "AngelScript",
+    "aliases": ["angelscript", "asc"],
+    "common": false
+  },
+  {
+    "id": "accesslog",
+    "name": "Apache Access Log",
+    "aliases": ["accesslog"],
+    "common": false
+  },
+  {
+    "id": "apache",
+    "name": "Apache config",
+    "aliases": ["apache", "apacheconf"],
+    "common": false
+  },
+  {
+    "id": "applescript",
+    "name": "AppleScript",
+    "aliases": ["applescript", "osascript"],
+    "common": false
+  },
+  {
+    "id": "arcade",
+    "name": "ArcGIS Arcade",
+    "aliases": ["arcade"],
+    "common": false
+  },
+  {
+    "id": "arduino",
+    "name": "Arduino",
+    "aliases": ["arduino", "ino"],
+    "common": false
+  },
+  {
+    "id": "armasm",
+    "name": "ARM Assembly",
+    "aliases": ["armasm", "arm"],
+    "common": false
+  },
+  {
+    "id": "asciidoc",
+    "name": "AsciiDoc",
+    "aliases": ["asciidoc", "adoc"],
+    "common": false
+  },
+  {
+    "id": "aspectj",
+    "name": "AspectJ",
+    "aliases": ["aspectj"],
+    "common": false
+  },
+  {
+    "id": "abnf",
+    "name": "Augmented Backus-Naur Form",
+    "aliases": ["abnf"],
+    "common": false
+  },
+  {
+    "id": "autohotkey",
+    "name": "AutoHotkey",
+    "aliases": ["autohotkey", "ahk"],
+    "common": false
+  },
+  {
+    "id": "autoit",
+    "name": "AutoIt",
+    "aliases": ["autoit"],
+    "common": false
+  },
+  {
+    "id": "avrasm",
+    "name": "AVR Assembly",
+    "aliases": ["avrasm"],
+    "common": false
+  },
+  {
+    "id": "awk",
+    "name": "Awk",
+    "aliases": ["awk"],
+    "common": false
+  },
+  {
+    "id": "bnf",
+    "name": "Backus–Naur Form",
+    "aliases": ["bnf"],
+    "common": false
+  },
+  {
+    "id": "bash",
+    "name": "Bash",
+    "aliases": ["bash", "sh", "zsh"],
+    "common": true
+  },
+  {
+    "id": "basic",
+    "name": "BASIC",
+    "aliases": ["basic"],
+    "common": false
+  },
+  {
+    "id": "dos",
+    "name": "Batch file (DOS)",
+    "aliases": ["dos", "bat", "batch", "cmd"],
+    "common": false
+  },
+  {
+    "id": "brainfuck",
+    "name": "Brainfuck",
+    "aliases": ["brainfuck", "bf"],
+    "common": false
+  },
+  {
+    "id": "c",
+    "name": "C",
+    "aliases": ["c", "h"],
+    "common": true
+  },
+  {
+    "id": "cal",
+    "name": "C/AL",
+    "aliases": ["cal"],
+    "common": false
+  },
+  {
+    "id": "csharp",
+    "name": "C#",
+    "aliases": ["csharp", "cs", "c#"],
+    "common": true
+  },
+  {
+    "id": "cpp",
+    "name": "C++",
+    "aliases": ["cpp", "cc", "c++", "h++", "hpp", "hh", "hxx", "cxx"],
+    "common": true
+  },
+  {
+    "id": "cos",
+    "name": "Caché Object Script",
+    "aliases": ["cos", "cls"],
+    "common": false
+  },
+  {
+    "id": "capnproto",
+    "name": "Cap’n Proto",
+    "aliases": ["capnproto", "capnp"],
+    "common": false
+  },
+  {
+    "id": "ceylon",
+    "name": "Ceylon",
+    "aliases": ["ceylon"],
+    "common": false
+  },
+  {
+    "id": "clean",
+    "name": "Clean",
+    "aliases": ["clean", "icl", "dcl"],
+    "common": false
+  },
+  {
+    "id": "clojure",
+    "name": "Clojure",
+    "aliases": ["clojure", "clj", "edn"],
+    "common": false
+  },
+  {
+    "id": "clojure-repl",
+    "name": "Clojure REPL",
+    "aliases": ["clojure-repl"],
+    "common": false
+  },
+  {
+    "id": "cmake",
+    "name": "CMake",
+    "aliases": ["cmake", "cmake.in"],
+    "common": false
+  },
+  {
+    "id": "coffeescript",
+    "name": "CoffeeScript",
+    "aliases": ["coffeescript", "coffee", "cson", "iced"],
+    "common": false
+  },
+  {
+    "id": "crmsh",
+    "name": "crmsh",
+    "aliases": ["crmsh", "crm", "pcmk"],
+    "common": false
+  },
+  {
+    "id": "crystal",
+    "name": "Crystal",
+    "aliases": ["crystal", "cr"],
+    "common": false
+  },
+  {
+    "id": "csp",
+    "name": "CSP",
+    "aliases": ["csp"],
+    "common": false
+  },
+  {
+    "id": "css",
+    "name": "CSS",
+    "aliases": ["css"],
+    "common": true
+  },
+  {
+    "id": "d",
+    "name": "D",
+    "aliases": ["d"],
+    "common": false
+  },
+  {
+    "id": "dart",
+    "name": "Dart",
+    "aliases": ["dart"],
+    "common": false
+  },
+  {
+    "id": "delphi",
+    "name": "Delphi",
+    "aliases": ["delphi", "dpr", "dfm", "pas", "pascal"],
+    "common": false
+  },
+  {
+    "id": "dts",
+    "name": "Device Tree",
+    "aliases": ["dts"],
+    "common": false
+  },
+  {
+    "id": "diff",
+    "name": "Diff",
+    "aliases": ["diff", "patch"],
+    "common": true
+  },
+  {
+    "id": "django",
+    "name": "Django",
+    "aliases": ["django", "jinja"],
+    "common": false
+  },
+  {
+    "id": "dns",
+    "name": "DNS Zone",
+    "aliases": ["dns", "bind", "zone"],
+    "common": false
+  },
+  {
+    "id": "dockerfile",
+    "name": "Dockerfile",
+    "aliases": ["dockerfile", "docker"],
+    "common": false
+  },
+  {
+    "id": "dsconfig",
+    "name": "dsconfig",
+    "aliases": ["dsconfig"],
+    "common": false
+  },
+  {
+    "id": "dust",
+    "name": "Dust",
+    "aliases": ["dust", "dst"],
+    "common": false
+  },
+  {
+    "id": "elixir",
+    "name": "Elixir",
+    "aliases": ["elixir", "ex", "exs"],
+    "common": false
+  },
+  {
+    "id": "elm",
+    "name": "Elm",
+    "aliases": ["elm"],
+    "common": false
+  },
+  {
+    "id": "erb",
+    "name": "ERB",
+    "aliases": ["erb"],
+    "common": false
+  },
+  {
+    "id": "erlang",
+    "name": "Erlang",
+    "aliases": ["erlang", "erl"],
+    "common": false
+  },
+  {
+    "id": "erlang-repl",
+    "name": "Erlang REPL",
+    "aliases": ["erlang-repl"],
+    "common": false
+  },
+  {
+    "id": "excel",
+    "name": "Excel formulae",
+    "aliases": ["excel", "xlsx", "xls"],
+    "common": false
+  },
+  {
+    "id": "ebnf",
+    "name": "Extended Backus-Naur Form",
+    "aliases": ["ebnf"],
+    "common": false
+  },
+  {
+    "id": "fsharp",
+    "name": "F#",
+    "aliases": ["fsharp", "fs", "f#"],
+    "common": false
+  },
+  {
+    "id": "fix",
+    "name": "FIX",
+    "aliases": ["fix"],
+    "common": false
+  },
+  {
+    "id": "flix",
+    "name": "Flix",
+    "aliases": ["flix"],
+    "common": false
+  },
+  {
+    "id": "fortran",
+    "name": "Fortran",
+    "aliases": ["fortran", "f90", "f95"],
+    "common": false
+  },
+  {
+    "id": "freedesktop",
+    "name": "FreeDesktop config",
+    "aliases": ["freedesktop", "desktop", "systemd"],
+    "common": false
+  },
+  {
+    "id": "gcode",
+    "name": "G-code (ISO 6983)",
+    "aliases": ["gcode", "nc"],
+    "common": false
+  },
+  {
+    "id": "gams",
+    "name": "GAMS",
+    "aliases": ["gams", "gms"],
+    "common": false
+  },
+  {
+    "id": "gauss",
+    "name": "GAUSS",
+    "aliases": ["gauss", "gss"],
+    "common": false
+  },
+  {
+    "id": "gherkin",
+    "name": "Gherkin",
+    "aliases": ["gherkin", "feature"],
+    "common": false
+  },
+  {
+    "id": "glsl",
+    "name": "GLSL",
+    "aliases": ["glsl"],
+    "common": false
+  },
+  {
+    "id": "gml",
+    "name": "GML",
+    "aliases": ["gml"],
+    "common": false
+  },
+  {
+    "id": "go",
+    "name": "Go",
+    "aliases": ["go", "golang"],
+    "common": true
+  },
+  {
+    "id": "golo",
+    "name": "Golo",
+    "aliases": ["golo"],
+    "common": false
+  },
+  {
+    "id": "gradle",
+    "name": "Gradle",
+    "aliases": ["gradle"],
+    "common": false
+  },
+  {
+    "id": "graphql",
+    "name": "GraphQL",
+    "aliases": ["graphql", "gql"],
+    "common": true
+  },
+  {
+    "id": "groovy",
+    "name": "Groovy",
+    "aliases": ["groovy"],
+    "common": false
+  },
+  {
+    "id": "haml",
+    "name": "HAML",
+    "aliases": ["haml"],
+    "common": false
+  },
+  {
+    "id": "handlebars",
+    "name": "Handlebars",
+    "aliases": ["handlebars", "hbs", "html.hbs", "html.handlebars", "htmlbars"],
+    "common": false
+  },
+  {
+    "id": "haskell",
+    "name": "Haskell",
+    "aliases": ["haskell", "hs"],
+    "common": false
+  },
+  {
+    "id": "haxe",
+    "name": "Haxe",
+    "aliases": ["haxe", "hx"],
+    "common": false
+  },
+  {
+    "id": "hsp",
+    "name": "HSP",
+    "aliases": ["hsp"],
+    "common": false
+  },
+  {
+    "id": "xml",
+    "name": "HTML, XML",
+    "aliases": ["xml", "html", "xhtml", "rss", "atom", "xjb", "xsd", "xsl", "plist", "wsf", "svg"],
+    "common": true
+  },
+  {
+    "id": "http",
+    "name": "HTTP",
+    "aliases": ["http", "https"],
+    "common": false
+  },
+  {
+    "id": "hy",
+    "name": "Hy",
+    "aliases": ["hy", "hylang"],
+    "common": false
+  },
+  {
+    "id": "inform7",
+    "name": "Inform 7",
+    "aliases": ["inform7", "i7"],
+    "common": false
+  },
+  {
+    "id": "x86asm",
+    "name": "Intel x86 Assembly",
+    "aliases": ["x86asm"],
+    "common": false
+  },
+  {
+    "id": "irpf90",
+    "name": "IRPF90",
+    "aliases": ["irpf90"],
+    "common": false
+  },
+  {
+    "id": "isbl",
+    "name": "ISBL",
+    "aliases": ["isbl"],
+    "common": false
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "aliases": ["java", "jsp"],
+    "common": true
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "aliases": ["javascript", "js", "jsx", "mjs", "cjs"],
+    "common": true
+  },
+  {
+    "id": "jboss-cli",
+    "name": "JBoss CLI",
+    "aliases": ["jboss-cli", "wildfly-cli"],
+    "common": false
+  },
+  {
+    "id": "json",
+    "name": "JSON",
+    "aliases": ["json", "jsonc", "json5"],
+    "common": true
+  },
+  {
+    "id": "julia",
+    "name": "Julia",
+    "aliases": ["julia"],
+    "common": false
+  },
+  {
+    "id": "julia-repl",
+    "name": "Julia REPL",
+    "aliases": ["julia-repl", "jldoctest"],
+    "common": false
+  },
+  {
+    "id": "kotlin",
+    "name": "Kotlin",
+    "aliases": ["kotlin", "kt", "kts", "ktm", "ktx"],
+    "common": true
+  },
+  {
+    "id": "lasso",
+    "name": "Lasso",
+    "aliases": ["lasso", "ls", "lassoscript"],
+    "common": false
+  },
+  {
+    "id": "latex",
+    "name": "LaTeX",
+    "aliases": ["latex", "tex"],
+    "common": false
+  },
+  {
+    "id": "ldif",
+    "name": "LDIF",
+    "aliases": ["ldif"],
+    "common": false
+  },
+  {
+    "id": "leaf",
+    "name": "Leaf",
+    "aliases": ["leaf"],
+    "common": false
+  },
+  {
+    "id": "less",
+    "name": "Less",
+    "aliases": ["less"],
+    "common": true
+  },
+  {
+    "id": "lisp",
+    "name": "Lisp",
+    "aliases": ["lisp"],
+    "common": false
+  },
+  {
+    "id": "livecodeserver",
+    "name": "LiveCode",
+    "aliases": ["livecodeserver"],
+    "common": false
+  },
+  {
+    "id": "livescript",
+    "name": "LiveScript",
+    "aliases": ["livescript", "ls"],
+    "common": false
+  },
+  {
+    "id": "llvm",
+    "name": "LLVM IR",
+    "aliases": ["llvm"],
+    "common": false
+  },
+  {
+    "id": "lsl",
+    "name": "LSL (Linden Scripting Language)",
+    "aliases": ["lsl"],
+    "common": false
+  },
+  {
+    "id": "lua",
+    "name": "Lua",
+    "aliases": ["lua", "pluto"],
+    "common": true
+  },
+  {
+    "id": "makefile",
+    "name": "Makefile",
+    "aliases": ["makefile", "mk", "mak", "make"],
+    "common": true
+  },
+  {
+    "id": "markdown",
+    "name": "Markdown",
+    "aliases": ["markdown", "md", "mkdown", "mkd"],
+    "common": true
+  },
+  {
+    "id": "mathematica",
+    "name": "Mathematica",
+    "aliases": ["mathematica", "mma", "wl"],
+    "common": false
+  },
+  {
+    "id": "matlab",
+    "name": "Matlab",
+    "aliases": ["matlab"],
+    "common": false
+  },
+  {
+    "id": "maxima",
+    "name": "Maxima",
+    "aliases": ["maxima"],
+    "common": false
+  },
+  {
+    "id": "mel",
+    "name": "MEL",
+    "aliases": ["mel"],
+    "common": false
+  },
+  {
+    "id": "mercury",
+    "name": "Mercury",
+    "aliases": ["mercury", "m", "moo"],
+    "common": false
+  },
+  {
+    "id": "routeros",
+    "name": "MikroTik RouterOS script",
+    "aliases": ["routeros", "mikrotik"],
+    "common": false
+  },
+  {
+    "id": "mipsasm",
+    "name": "MIPS Assembly",
+    "aliases": ["mipsasm", "mips"],
+    "common": false
+  },
+  {
+    "id": "mizar",
+    "name": "Mizar",
+    "aliases": ["mizar"],
+    "common": false
+  },
+  {
+    "id": "mojolicious",
+    "name": "Mojolicious",
+    "aliases": ["mojolicious"],
+    "common": false
+  },
+  {
+    "id": "monkey",
+    "name": "Monkey",
+    "aliases": ["monkey"],
+    "common": false
+  },
+  {
+    "id": "moonscript",
+    "name": "MoonScript",
+    "aliases": ["moonscript", "moon"],
+    "common": false
+  },
+  {
+    "id": "n1ql",
+    "name": "N1QL",
+    "aliases": ["n1ql"],
+    "common": false
+  },
+  {
+    "id": "nestedtext",
+    "name": "Nested Text",
+    "aliases": ["nestedtext", "nt"],
+    "common": false
+  },
+  {
+    "id": "nginx",
+    "name": "Nginx config",
+    "aliases": ["nginx", "nginxconf"],
+    "common": false
+  },
+  {
+    "id": "nim",
+    "name": "Nim",
+    "aliases": ["nim"],
+    "common": false
+  },
+  {
+    "id": "nix",
+    "name": "Nix",
+    "aliases": ["nix", "nixos"],
+    "common": false
+  },
+  {
+    "id": "node-repl",
+    "name": "Node REPL",
+    "aliases": ["node-repl"],
+    "common": false
+  },
+  {
+    "id": "nsis",
+    "name": "NSIS",
+    "aliases": ["nsis"],
+    "common": false
+  },
+  {
+    "id": "objectivec",
+    "name": "Objective-C",
+    "aliases": ["objectivec", "mm", "objc", "obj-c", "obj-c++", "objective-c++"],
+    "common": true
+  },
+  {
+    "id": "ocaml",
+    "name": "OCaml",
+    "aliases": ["ocaml", "ml"],
+    "common": false
+  },
+  {
+    "id": "odin",
+    "name": "Odin",
+    "aliases": ["odin", "odinlang"],
+    "common": false
+  },
+  {
+    "id": "openscad",
+    "name": "OpenSCAD",
+    "aliases": ["openscad", "scad"],
+    "common": false
+  },
+  {
+    "id": "ruleslanguage",
+    "name": "Oracle Rules Language",
+    "aliases": ["ruleslanguage"],
+    "common": false
+  },
+  {
+    "id": "oxygene",
+    "name": "Oxygene",
+    "aliases": ["oxygene"],
+    "common": false
+  },
+  {
+    "id": "pf",
+    "name": "Packet Filter config",
+    "aliases": ["pf", "pf.conf"],
+    "common": false
+  },
+  {
+    "id": "parser3",
+    "name": "Parser3",
+    "aliases": ["parser3"],
+    "common": false
+  },
+  {
+    "id": "perl",
+    "name": "Perl",
+    "aliases": ["perl", "pl", "pm"],
+    "common": true
+  },
+  {
+    "id": "php",
+    "name": "php",
+    "aliases": ["php"],
+    "common": true
+  },
+  {
+    "id": "php-template",
+    "name": "PHP template",
+    "aliases": ["php-template"],
+    "common": true
+  },
+  {
+    "id": "plaintext",
+    "name": "Plain text",
+    "aliases": ["plaintext", "text", "txt"],
+    "common": true
+  },
+  {
+    "id": "pony",
+    "name": "Pony",
+    "aliases": ["pony"],
+    "common": false
+  },
+  {
+    "id": "pgsql",
+    "name": "PostgreSQL",
+    "aliases": ["pgsql", "postgres", "postgresql"],
+    "common": false
+  },
+  {
+    "id": "powershell",
+    "name": "PowerShell",
+    "aliases": ["powershell", "pwsh", "ps", "ps1"],
+    "common": false
+  },
+  {
+    "id": "processing",
+    "name": "Processing",
+    "aliases": ["processing", "pde"],
+    "common": false
+  },
+  {
+    "id": "prolog",
+    "name": "Prolog",
+    "aliases": ["prolog"],
+    "common": false
+  },
+  {
+    "id": "protobuf",
+    "name": "Protocol Buffers",
+    "aliases": ["protobuf", "proto"],
+    "common": false
+  },
+  {
+    "id": "puppet",
+    "name": "Puppet",
+    "aliases": ["puppet", "pp"],
+    "common": false
+  },
+  {
+    "id": "purebasic",
+    "name": "PureBASIC",
+    "aliases": ["purebasic", "pb", "pbi"],
+    "common": false
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "aliases": ["python", "py", "gyp", "ipython"],
+    "common": true
+  },
+  {
+    "id": "profile",
+    "name": "Python profiler",
+    "aliases": ["profile"],
+    "common": false
+  },
+  {
+    "id": "python-repl",
+    "name": "python-repl",
+    "aliases": ["python-repl", "pycon"],
+    "common": true
+  },
+  {
+    "id": "q",
+    "name": "Q",
+    "aliases": ["q", "k", "kdb"],
+    "common": false
+  },
+  {
+    "id": "qml",
+    "name": "QML",
+    "aliases": ["qml", "qt"],
+    "common": false
+  },
+  {
+    "id": "r",
+    "name": "R",
+    "aliases": ["r"],
+    "common": true
+  },
+  {
+    "id": "reasonml",
+    "name": "ReasonML",
+    "aliases": ["reasonml", "re"],
+    "common": false
+  },
+  {
+    "id": "rib",
+    "name": "RenderMan RIB",
+    "aliases": ["rib"],
+    "common": false
+  },
+  {
+    "id": "rsl",
+    "name": "RenderMan RSL",
+    "aliases": ["rsl"],
+    "common": false
+  },
+  {
+    "id": "roboconf",
+    "name": "Roboconf",
+    "aliases": ["roboconf", "graph", "instances"],
+    "common": false
+  },
+  {
+    "id": "coq",
+    "name": "Rocq",
+    "aliases": ["coq", "rocq"],
+    "common": false
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby",
+    "aliases": ["ruby", "rb", "gemspec", "podspec", "thor", "irb"],
+    "common": true
+  },
+  {
+    "id": "rust",
+    "name": "Rust",
+    "aliases": ["rust", "rs"],
+    "common": true
+  },
+  {
+    "id": "sas",
+    "name": "SAS",
+    "aliases": ["sas"],
+    "common": false
+  },
+  {
+    "id": "scala",
+    "name": "Scala",
+    "aliases": ["scala"],
+    "common": false
+  },
+  {
+    "id": "scheme",
+    "name": "Scheme",
+    "aliases": ["scheme", "scm"],
+    "common": false
+  },
+  {
+    "id": "scilab",
+    "name": "Scilab",
+    "aliases": ["scilab", "sci"],
+    "common": false
+  },
+  {
+    "id": "scss",
+    "name": "SCSS",
+    "aliases": ["scss"],
+    "common": true
+  },
+  {
+    "id": "shell",
+    "name": "Shell Session",
+    "aliases": ["shell", "console", "shellsession"],
+    "common": true
+  },
+  {
+    "id": "smali",
+    "name": "Smali",
+    "aliases": ["smali"],
+    "common": false
+  },
+  {
+    "id": "smalltalk",
+    "name": "Smalltalk",
+    "aliases": ["smalltalk", "st"],
+    "common": false
+  },
+  {
+    "id": "sml",
+    "name": "SML (Standard ML)",
+    "aliases": ["sml", "ml"],
+    "common": false
+  },
+  {
+    "id": "sqf",
+    "name": "SQF",
+    "aliases": ["sqf"],
+    "common": false
+  },
+  {
+    "id": "sql",
+    "name": "SQL",
+    "aliases": ["sql"],
+    "common": true
+  },
+  {
+    "id": "stan",
+    "name": "Stan",
+    "aliases": ["stan", "stanfuncs"],
+    "common": false
+  },
+  {
+    "id": "stata",
+    "name": "Stata",
+    "aliases": ["stata", "do", "ado"],
+    "common": false
+  },
+  {
+    "id": "step21",
+    "name": "STEP Part 21",
+    "aliases": ["step21", "p21", "step", "stp"],
+    "common": false
+  },
+  {
+    "id": "stylus",
+    "name": "Stylus",
+    "aliases": ["stylus", "styl"],
+    "common": false
+  },
+  {
+    "id": "subunit",
+    "name": "SubUnit",
+    "aliases": ["subunit"],
+    "common": false
+  },
+  {
+    "id": "swift",
+    "name": "Swift",
+    "aliases": ["swift"],
+    "common": true
+  },
+  {
+    "id": "taggerscript",
+    "name": "Tagger Script",
+    "aliases": ["taggerscript"],
+    "common": false
+  },
+  {
+    "id": "tcl",
+    "name": "Tcl",
+    "aliases": ["tcl", "tk"],
+    "common": false
+  },
+  {
+    "id": "tap",
+    "name": "Test Anything Protocol",
+    "aliases": ["tap"],
+    "common": false
+  },
+  {
+    "id": "thrift",
+    "name": "Thrift",
+    "aliases": ["thrift"],
+    "common": false
+  },
+  {
+    "id": "ini",
+    "name": "TOML, also INI",
+    "aliases": ["ini", "toml"],
+    "common": true
+  },
+  {
+    "id": "tp",
+    "name": "TP",
+    "aliases": ["tp"],
+    "common": false
+  },
+  {
+    "id": "twig",
+    "name": "Twig",
+    "aliases": ["twig", "craftcms"],
+    "common": false
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "aliases": ["typescript", "ts", "tsx", "mts", "cts"],
+    "common": true
+  },
+  {
+    "id": "vala",
+    "name": "Vala",
+    "aliases": ["vala"],
+    "common": false
+  },
+  {
+    "id": "vbscript",
+    "name": "VBScript",
+    "aliases": ["vbscript", "vbs"],
+    "common": false
+  },
+  {
+    "id": "vbscript-html",
+    "name": "VBScript in HTML",
+    "aliases": ["vbscript-html"],
+    "common": false
+  },
+  {
+    "id": "verilog",
+    "name": "Verilog",
+    "aliases": ["verilog", "v", "sv", "svh"],
+    "common": false
+  },
+  {
+    "id": "vhdl",
+    "name": "VHDL",
+    "aliases": ["vhdl"],
+    "common": false
+  },
+  {
+    "id": "vim",
+    "name": "Vim Script",
+    "aliases": ["vim"],
+    "common": false
+  },
+  {
+    "id": "vbnet",
+    "name": "Visual Basic .NET",
+    "aliases": ["vbnet", "vb"],
+    "common": true
+  },
+  {
+    "id": "wasm",
+    "name": "WebAssembly",
+    "aliases": ["wasm"],
+    "common": true
+  },
+  {
+    "id": "wren",
+    "name": "Wren",
+    "aliases": ["wren"],
+    "common": false
+  },
+  {
+    "id": "axapta",
+    "name": "X++",
+    "aliases": ["axapta", "x++"],
+    "common": false
+  },
+  {
+    "id": "xl",
+    "name": "XL",
+    "aliases": ["xl", "tao"],
+    "common": false
+  },
+  {
+    "id": "xquery",
+    "name": "XQuery",
+    "aliases": ["xquery", "xpath", "xq", "xqm"],
+    "common": false
+  },
+  {
+    "id": "yaml",
+    "name": "YAML",
+    "aliases": ["yaml", "yml"],
+    "common": true
+  },
+  {
+    "id": "zephir",
+    "name": "Zephir",
+    "aliases": ["zephir", "zep"],
+    "common": false
+  }
+]
