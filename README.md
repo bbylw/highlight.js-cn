@@ -65,9 +65,11 @@ Highlight.js 是一个用 JavaScript 编写的语法高亮库。它既可在浏�
 在网页中使用 highlight.js 的最低配置是：引入该库和任意一个主题，然后调用 [`highlightAll`][1]：
 
 ```html
-<link rel="stylesheet" href="/path/to/styles/default.min.css">
+<link rel="stylesheet" href="/path/to/styles/default.min.css" />
 <script src="/path/to/highlight.min.js"></script>
-<script>hljs.highlightAll();</script>
+<script>
+  hljs.highlightAll();
+</script>
 ```
 
 这会查找并高亮 `<pre><code>` 标签中的代码，并尝试自动检测语言。如果自动检测不适合你的场景，或者你更希望显式指定语言，可以通过 `class` 属性手动指定：
@@ -98,20 +100,20 @@ Highlight.js 是一个用 JavaScript 编写的语法高亮库。它既可在浏�
 
 ```js
 // load the library and ALL languages
-hljs = require('highlight.js');
-html = hljs.highlightAuto('<h1>Hello World!</h1>').value
+hljs = require("highlight.js");
+html = hljs.highlightAuto("<h1>Hello World!</h1>").value;
 ```
 
 若只想加载常用语言的“common”子集：
 
 ```js
-hljs = require('highlight.js/lib/common');
+hljs = require("highlight.js/lib/common");
 ```
 
 若要高亮指定语言的代码，请使用 `highlight`：
 
 ```js
-html = hljs.highlight('<h1>Hello World!</h1>', {language: 'xml'}).value
+html = hljs.highlight("<h1>Hello World!</h1>", { language: "xml" }).value;
 ```
 
 关于 `require` 与 `import` 用法的更多示例，请参阅[导入库](#导入库)。有关 `highlight` 或 `highlightAuto` 返回结果对象的更多信息，请参阅 [API 文档](https://highlightjs.readthedocs.io/en/latest/api.html)。
@@ -127,8 +129,8 @@ Highlight.js 核心库支持 180 多种语言。此外还有第三方语言定�
 例如，下面这段代码大致等价于调用 [`highlightAll`][1]，但改为手动完成工作：
 
 ```js
-document.addEventListener('DOMContentLoaded', (event) => {
-  document.querySelectorAll('pre code').forEach((el) => {
+document.addEventListener("DOMContentLoaded", (event) => {
+  document.querySelectorAll("pre code").forEach((el) => {
     hljs.highlightElement(el);
   });
 });
@@ -143,14 +145,14 @@ document.addEventListener('DOMContentLoaded', (event) => {
 假设代码块使用 `div` 作为标记：
 
 ```html
-<div class='code'>...</div>
+<div class="code">...</div>
 ```
 
 可以这样手动高亮这些代码块：
 
 ```js
 // first, find all the div.code blocks
-document.querySelectorAll('div.code').forEach(el => {
+document.querySelectorAll("div.code").forEach((el) => {
   // then highlight each
   hljs.highlightElement(el);
 });
@@ -175,10 +177,12 @@ div.code {
 在主脚本中：
 
 ```js
-addEventListener('load', () => {
-  const code = document.querySelector('#code');
-  const worker = new Worker('worker.js');
-  worker.onmessage = (event) => { code.innerHTML = event.data; }
+addEventListener("load", () => {
+  const code = document.querySelector("#code");
+  const worker = new Worker("worker.js");
+  worker.onmessage = (event) => {
+    code.innerHTML = event.data;
+  };
   worker.postMessage(code.textContent);
 });
 ```
@@ -187,7 +191,7 @@ addEventListener('load', () => {
 
 ```js
 onmessage = (event) => {
-  importScripts('<path>/highlight.min.js');
+  importScripts("<path>/highlight.min.js");
   const result = self.hljs.highlightAuto(event.data);
   postMessage(result.value);
 };
@@ -203,23 +207,23 @@ onmessage = (event) => {
 
 ```js
 // require the highlight.js library, including all languages
-const hljs = require('./highlight.js');
-const highlightedCode = hljs.highlightAuto('<span>Hello World!</span>').value
+const hljs = require("./highlight.js");
+const highlightedCode = hljs.highlightAuto("<span>Hello World!</span>").value;
 ```
 
 如需更小的体积，可加载常用语言子集（与默认浏览器构建使用的语言集合相同）：
 
 ```js
-const hljs = require('highlight.js/lib/common');
+const hljs = require("highlight.js/lib/common");
 ```
 
 如需最小体积，只加载所需的语言：
 
 ```js
-const hljs = require('highlight.js/lib/core');
-hljs.registerLanguage('xml', require('highlight.js/lib/languages/xml'));
+const hljs = require("highlight.js/lib/core");
+hljs.registerLanguage("xml", require("highlight.js/lib/languages/xml"));
 
-const highlightedCode = hljs.highlight('<span>Hello World!</span>', {language: 'xml'}).value
+const highlightedCode = hljs.highlight("<span>Hello World!</span>", { language: "xml" }).value;
 ```
 
 ### Node.js ES6 模块与 `import`
@@ -227,67 +231,67 @@ const highlightedCode = hljs.highlight('<span>Hello World!</span>', {language: '
 默认导入会注册所有语言：
 
 ```js
-import hljs from 'highlight.js';
+import hljs from "highlight.js";
 ```
 
 更高效的做法是只导入库本身，再注册需要的语言：
 
 ```js
-import hljs from 'highlight.js/lib/core';
-import javascript from 'highlight.js/lib/languages/javascript';
-hljs.registerLanguage('javascript', javascript);
+import hljs from "highlight.js/lib/core";
+import javascript from "highlight.js/lib/languages/javascript";
+hljs.registerLanguage("javascript", javascript);
 ```
 
 如果构建工具会处理 CSS 导入，也可以直接将主题作为模块导入：
 
 ```js
-import hljs from 'highlight.js';
-import 'highlight.js/styles/github.css';
+import hljs from "highlight.js";
+import "highlight.js/styles/github.css";
 ```
 
 ### 浏览器中的 ES6 模块
 
-*注意：目前需要安装 `@highlightjs/cdn-assets` 包，而不是 `highlight.js`。见[下载预构建的 CDN 资源](#下载预构建的-cdn-资源)*
+_注意：目前需要安装 `@highlightjs/cdn-assets` 包，而不是 `highlight.js`。见[下载预构建的 CDN 资源](#下载预构建的-cdn-资源)_
 
 若只想导入库并注册所需语言：
 
 ```js
-import hljs from './assets/js/@highlightjs/cdn-assets/es/core.js';
-import javascript from './assets/js/@highlightjs/cdn-assets/es/languages/javascript.min.js';
+import hljs from "./assets/js/@highlightjs/cdn-assets/es/core.js";
+import javascript from "./assets/js/@highlightjs/cdn-assets/es/languages/javascript.min.js";
 
-hljs.registerLanguage('javascript', javascript);
+hljs.registerLanguage("javascript", javascript);
 ```
 
 若要导入库并注册所有语言：
 
 ```js
-import hljs from './assets/js/@highlightjs/cdn-assets/es/highlight.js';
+import hljs from "./assets/js/@highlightjs/cdn-assets/es/highlight.js";
 ```
 
-*注意：这些文件的路径取决于你在项目或网站中安装或复制它们的位置。上面的路径仅作示例。*
+_注意：这些文件的路径取决于你在项目或网站中安装或复制它们的位置。上面的路径仅作示例。_
 
 也可以使用 [`importmap`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script/type/importmap)，以类似 Node 的方式导入：
 
 ```html
 <script type="importmap">
-{
-	"imports": {
-		"@highlightjs": "./assets/js/@highlightjs/cdn-assets/es/"
-	}
-}
+  {
+    "imports": {
+      "@highlightjs": "./assets/js/@highlightjs/cdn-assets/es/"
+    }
+  }
 </script>
 ```
 
 将上述代码放入 HTML 后，JavaScript 便可使用 `importmap` 中的命名键导入，例如本例中的 `@highlightjs`：
 
 ```js
-import hljs from '@highlightjs/core.js';
-import javascript from '@highlightjs/languages/javascript.min.js';
+import hljs from "@highlightjs/core.js";
+import javascript from "@highlightjs/languages/javascript.min.js";
 
-hljs.registerLanguage('javascript', javascript);
+hljs.registerLanguage("javascript", javascript);
 ```
 
-*注意：也可以直接从完全静态的 URL 导入，例如预构建的 ES6 Module CDN 资源。具体示例见[通过 CDN 获取](#通过-cdn-获取)。*
+_注意：也可以直接从完全静态的 URL 导入，例如预构建的 ES6 Module CDN 资源。具体示例见[通过 CDN 获取](#通过-cdn-获取)。_
 
 ## 获取库
 
@@ -310,8 +314,11 @@ r.js -o name=hljs paths.hljs=/path/to/highlight out=highlight.js
 若要浏览器在执行 CDN 脚本前先进行校验，请从 [DIGESTS.md](https://github.com/highlightjs/cdn-release/blob/main/DIGESTS.md) 复制该文件对应的 SHA-384 摘要。请先在 CDN 项目中选出与脚本版本匹配的标签，再将下方占位符替换为完整摘要（包含 `sha384-`）：
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/highlight.min.js"
-        integrity="HASHGOESHERE" crossorigin="anonymous"></script>
+<script
+  src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/highlight.min.js"
+  integrity="HASHGOESHERE"
+  crossorigin="anonymous"
+></script>
 ```
 
 #### cdnjs（[链接](https://cdnjs.com/libraries/highlight.js)）
@@ -319,7 +326,10 @@ r.js -o name=hljs paths.hljs=/path/to/highlight out=highlight.js
 ##### Common JS
 
 ```html
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/styles/default.min.css">
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/styles/default.min.css"
+/>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/highlight.min.js"></script>
 <!-- and it's easy to individually load additional languages -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/languages/go.min.js"></script>
@@ -327,23 +337,28 @@ r.js -o name=hljs paths.hljs=/path/to/highlight out=highlight.js
 
 ##### ES6 Modules
 
-````html
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/styles/dark.min.css">
+```html
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/styles/dark.min.css"
+/>
 <script type="module">
-import hljs from 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/es/highlight.min.js';
-//  and it's easy to individually load additional languages
-import go from 'https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/es/languages/go.min.js';
-hljs.registerLanguage('go', go);
+  import hljs from "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/es/highlight.min.js";
+  //  and it's easy to individually load additional languages
+  import go from "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/es/languages/go.min.js";
+  hljs.registerLanguage("go", go);
 </script>
-
-````
+```
 
 #### jsdelivr（[链接](https://www.jsdelivr.com/package/gh/highlightjs/cdn-release)）
 
 ##### Common JS
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/styles/default.min.css">
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/styles/default.min.css"
+/>
 <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/highlight.min.js"></script>
 <!-- and it's easy to individually load additional languages -->
 <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/languages/go.min.js"></script>
@@ -352,12 +367,15 @@ hljs.registerLanguage('go', go);
 ##### ES6 Modules
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/styles/default.min.css">
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/styles/default.min.css"
+/>
 <script type="module">
-import hljs from 'https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/es/highlight.min.js';
-//  and it's easy to individually load additional languages
-import go from 'https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/es/languages/go.min.js';
-hljs.registerLanguage('go', go);
+  import hljs from "https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/es/highlight.min.js";
+  //  and it's easy to individually load additional languages
+  import go from "https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.13.0/build/es/languages/go.min.js";
+  hljs.registerLanguage("go", go);
 </script>
 ```
 
@@ -366,7 +384,10 @@ hljs.registerLanguage('go', go);
 ##### Common JS
 
 ```html
-<link rel="stylesheet" href="https://unpkg.com/@highlightjs/cdn-assets@11.13.0/styles/default.min.css">
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/@highlightjs/cdn-assets@11.13.0/styles/default.min.css"
+/>
 <script src="https://unpkg.com/@highlightjs/cdn-assets@11.13.0/highlight.min.js"></script>
 <!-- and it's easy to individually load additional languages -->
 <script src="https://unpkg.com/@highlightjs/cdn-assets@11.13.0/languages/go.min.js"></script>
@@ -375,16 +396,19 @@ hljs.registerLanguage('go', go);
 ##### ES6 Modules
 
 ```html
-<link rel="stylesheet" href="https://unpkg.com/@highlightjs/cdn-assets@11.13.0/styles/default.min.css">
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/@highlightjs/cdn-assets@11.13.0/styles/default.min.css"
+/>
 <script type="module">
-import hljs from 'https://unpkg.com/@highlightjs/cdn-assets@11.13.0/es/highlight.min.js';
-//  and it's easy to individually load & register additional languages
-import go from 'https://unpkg.com/@highlightjs/cdn-assets@11.13.0/es/languages/go.min.js';
-hljs.registerLanguage('go', go);
+  import hljs from "https://unpkg.com/@highlightjs/cdn-assets@11.13.0/es/highlight.min.js";
+  //  and it's easy to individually load & register additional languages
+  import go from "https://unpkg.com/@highlightjs/cdn-assets@11.13.0/es/languages/go.min.js";
+  hljs.registerLanguage("go", go);
 </script>
 ```
 
-**注意：** *CDN 托管的 `highlight.min.js` 并未打包所有语言*，因为那样体积会非常大。默认打包的“common”语言列表可在[下载页][5]查看。
+**注意：** _CDN 托管的 `highlight.min.js` 并未打包所有语言_，因为那样体积会非常大。默认打包的“common”语言列表可在[下载页][5]查看。
 
 ### 下载预构建的 CDN 资源
 
